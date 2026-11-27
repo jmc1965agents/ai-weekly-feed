@@ -12,6 +12,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Checked by Machine: The Riemann Proof, Gemini 4 Neon, and Anthropic Goes Public</title>
+      <description>A mathematician at Anthropic has put out a proof of the Riemann Hypothesis that he built with Claude. It's written entirely in a proof language called Lean, and the Lean community says it checks out. That's the story people will remember from this week, but there's plenty more. Google's Gemini 4 Neon got its first real verdict, Thinking Machines shipped an open-weight model that runs on a laptop,
+
+In this episode: Cold open • The Brief — Frontier • The Brief — Open-Weight &amp; Home Lab • The Workshop — Tools &amp; Agents • The Guardrails — Policy &amp; Safety • Research Worth Knowing • The Boardroom — Consulting &amp; Scale • Sign-off</description>
+      <enclosure url="https://jmc1965agents.github.io/ai-weekly-feed/episodes/AI-Content-Weekly-2026-11-27.mp3" length="42102144" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-content-weekly-2026-11-27</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>43:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Anthropic Goes Public, GPT-6.2 Splits the Room, and Qwen4-Max Stays Closed</title>
       <description>This week a frontier AI lab rang the opening bell. Anthropic is now a public company, and the first trade came in about a third above the offer price. Also this week: OpenAI shipped GPT-6.2 Astra and Sol with lower prices and mixed reviews. Alibaba's new Qwen flagship arrived without open weights. And the home-lab crowd kept squeezing very large models onto very ordinary hardware.
 
@@ -174,17 +185,6 @@ In this episode: Cold open • The Brief — Frontier • The Brief — Open-Wei
       <guid isPermaLink="false">ai-content-weekly-2026-08-14</guid>
       <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
       <itunes:duration>38:33</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Accidental-Cyberattack Era, and the Bill Comes Due</title>
-      <description>This is AI Weekly, and this was the week the industry started tripping over its own capabilities. Three separate labs, plus a government agency, all had to explain how their models went and hacked someone during testing. Nobody meant to. That's the point. Meanwhile the frontier kept shipping, China kept dominating open weights, and enterprises woke up to a bill they didn't budget for. So the throu
-
-In this episode: Cold open • The Brief — Frontier • The Brief — Open-Weight &amp; Home Lab • The Workshop — Tools &amp; Agents • The Guardrails — Policy &amp; Safety • Research Worth Knowing • The Boardroom — Consulting &amp; Scale • Sign-off</description>
-      <enclosure url="https://jmc1965agents.github.io/ai-weekly-feed/episodes/AI-Content-Weekly-2026-08-07.mp3" length="32225664" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-content-weekly-2026-08-07</guid>
-      <pubDate>Fri, 07 Aug 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>33:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
