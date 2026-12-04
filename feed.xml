@@ -12,6 +12,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Cursor Becomes Grok Build, Qwen 4 Arrives, and Big Tech Sounds the Post-Quantum Alarm</title>
+      <description>This week the frontier labs argued in public about how fast they should go. Google's DeepMind chief credited AI with helping build the next Gemini. A day later, Anthropic said it was holding back training its own next model. Meanwhile, eight of the biggest names in tech told everyone to move to post-quantum encryption now. Cursor lost its name and became Grok Build. And the first open-weight Qwen
+
+In this episode: Cold open • The Brief — Frontier • The Brief — Open-Weight &amp; Home Lab • The Workshop — Tools &amp; Agents • The Guardrails — Policy &amp; Safety • Research Worth Knowing • The Boardroom — Consulting &amp; Scale • Sign-off</description>
+      <enclosure url="https://jmc1965agents.github.io/ai-weekly-feed/episodes/AI-Content-Weekly-2026-12-04.mp3" length="42065664" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-content-weekly-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>43:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Checked by Machine: The Riemann Proof, Gemini 4 Neon, and Anthropic Goes Public</title>
       <description>A mathematician at Anthropic has put out a proof of the Riemann Hypothesis that he built with Claude. It's written entirely in a proof language called Lean, and the Lean community says it checks out. That's the story people will remember from this week, but there's plenty more. Google's Gemini 4 Neon got its first real verdict, Thinking Machines shipped an open-weight model that runs on a laptop,
 
@@ -174,17 +185,6 @@ In this episode: Cold open • The Brief — Frontier • The Brief — Open-Wei
       <guid isPermaLink="false">ai-content-weekly-2026-08-21</guid>
       <pubDate>Fri, 21 Aug 2026 12:00:00 +0000</pubDate>
       <itunes:duration>31:07</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Speed as a Product, and the Open-Weight Flood</title>
-      <description>Welcome back to AI Weekly. This is the show for people who build with this stuff, teach it, sell it, and run it on their own hardware. And this was a loud week. The through-line? Speed and sovereignty. OpenAI started selling latency as its own product, renting out Cerebras silicon to make an existing model run up to fourteen times faster. Meanwhile the open-weight world dropped a small avalanche o
-
-In this episode: Cold open • The Brief — Frontier • The Brief — Open-Weight &amp; Home Lab • The Workshop — Tools &amp; Agents • The Guardrails — Policy &amp; Safety • Research Worth Knowing</description>
-      <enclosure url="https://jmc1965agents.github.io/ai-weekly-feed/episodes/AI-Content-Weekly-2026-08-14.mp3" length="37019904" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-content-weekly-2026-08-14</guid>
-      <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>38:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
